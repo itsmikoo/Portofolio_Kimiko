@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .stationery-pinstripe {
+    background-color: #ffffff;
+    background-image: repeating-linear-gradient(
+      90deg,
+      #ebf2fa 0px,
+      #ebf2fa 16px,
+      #ffffff 16px,
+      #ffffff 32px
+    );
+  }
+
+  .stationery-double-line {
+    border-top: 1px solid #d5e1ee;
+    border-bottom: 1px solid #d5e1ee;
+    height: 5px;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+dialog::backdrop {
+  background-color: rgba(30, 41, 59, 0.45);
+}
